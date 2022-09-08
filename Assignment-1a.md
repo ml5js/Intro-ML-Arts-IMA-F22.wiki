@@ -12,3 +12,5 @@ You are not required to make your posts publicly available, please see [these pr
 - Yining -- [my homework 1](http://1023.io)
 - Jiwon -- [week 1 hw](https://wp.nyu.edu/tischschoolofthearts-jiwon/category/machine-learning-for-arts/)
 - Ziyuan -- [week 1 hw](http://162.83.165.33:4242/week1)
+- Hannah -- [week 1 hw](https://www.notion.so/Assignment-1a-8ee6b7529a0047fe99b80ae61d5396fd)
+
