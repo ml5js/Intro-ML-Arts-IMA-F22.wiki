@@ -1,1 +1,0 @@
---[week 1 hw](https://wp.nyu.edu/demizhoublog/week-1-homework/)
