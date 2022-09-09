@@ -14,4 +14,5 @@ You are not required to make your posts publicly available, please see [these pr
 - Ziyuan -- [week 1 hw](http://162.83.165.33:4242/week1)
 - Hannah -- [week 1 hw](https://www.notion.so/Assignment-1a-8ee6b7529a0047fe99b80ae61d5396fd)
 - Jiayi Tan--[week 1 hw](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-2/)
+- Demi --[week 1 hw](https://wp.nyu.edu/demizhoublog/week-1-homework/)
 
