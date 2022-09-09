@@ -18,4 +18,5 @@ You are not required to make your posts publicly available, please see [these pr
 - Snow -- [week 1 hw](https://wp.nyu.edu/nyushanghai-snowvr/2022/09/09/post-1/)
 - Carolina -- [Week 1 - Intro to ML](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/)
 - Fatema -- [Week 1 hw](https://wp.nyu.edu/fatemasitpblog/week-1/)
+- Ellen -- [week 1 hw](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/09/08/under-topic-1/)
 
