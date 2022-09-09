@@ -16,4 +16,5 @@ You are not required to make your posts publicly available, please see [these pr
 - Jiayi Tan--[week 1 hw](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-2/)
 - Demi --[week 1 hw](https://wp.nyu.edu/demizhoublog/week-1-homework/)
 - Snow -- [week 1 hw](https://wp.nyu.edu/nyushanghai-snowvr/2022/09/09/post-1/)
+- Carolina -- [Week 1 - Intro to ML](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/)
 
