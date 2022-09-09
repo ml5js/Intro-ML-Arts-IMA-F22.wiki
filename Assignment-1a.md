@@ -21,3 +21,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Fatema -- [Week 1 hw](https://wp.nyu.edu/fatemasitpblog/week-1/)
 - Ellen -- [week 1 hw](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/09/08/under-topic-1/)
 - Liam -- [Week 1 hw](https://www.notion.so/ltft/Week-1-3b28c0f070f84fa89c7c32b66f80ff8d)
+- Andres -- [Week 1 hw](https://github.com/andresugartechea/Intro-ML-Arts/blob/main/homework/week_1/README.md)
