@@ -23,3 +23,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Liam -- [Week 1 hw](https://www.notion.so/ltft/Week-1-3b28c0f070f84fa89c7c32b66f80ff8d)
 - Andres -- [Week 1 hw](https://github.com/andresugartechea/Intro-ML-Arts/blob/main/homework/week_1/README.md)
 - Anzhelika -- [Week 1 HW](https://wp.nyu.edu/an/2022/09/10/week_1/)
+- Rebecca -- [Week 1 HW](https://wp.nyu.edu/nyushanghai-mlblogs/2022/09/08/a-peoples-guide-to-ai/)
