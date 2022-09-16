@@ -18,4 +18,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Liam Tsang -- [Assignment 1b](https://www.notion.so/ltft/Week-2-066949d9926a46ac95ebde4aa13c001a)
 - Carolina Herrera -- [Week 2](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-two)
 - Snow Chen -- [1b](https://wp.nyu.edu/nyushanghai-snowvr/2022/09/16/assignment-1b/)
-
+- Max Chu -- [1b](https://wp.nyu.edu/tischschoolofthearts-maxmachinelearning/)
