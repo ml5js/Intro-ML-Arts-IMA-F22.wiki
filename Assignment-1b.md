@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Demi Zhou -- [hw week 2](https://wp.nyu.edu/demizhoublog/week-2-homework/)
 - Jiayi Tan-- [Assigment 1b](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-3/)
 - Jiwon Yu -- [Week 2 Homework](https://wp.nyu.edu/tischschoolofthearts-jiwon/)
+- Hannah Zhao -- [Assignment 1b](https://www.notion.so/Assignment-1b-25fb1d58520948fc87015d66207d0df3)
