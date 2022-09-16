@@ -9,3 +9,4 @@ You are not required to make your posts publicly available, please see [these pr
 
 - Name -- [post title](post url)
 - Ziyuan -- [ImageNet](http://162.83.165.33:4242/week2)
+- Demi Zhou -- [hw week 2](https://wp.nyu.edu/demizhoublog/week-2-homework/)
