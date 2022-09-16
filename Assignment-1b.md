@@ -14,4 +14,5 @@ You are not required to make your posts publicly available, please see [these pr
 - Jiwon Yu -- [Week 2 Homework](https://wp.nyu.edu/tischschoolofthearts-jiwon/)
 - Hannah Zhao -- [Assignment 1b](https://www.notion.so/Assignment-1b-25fb1d58520948fc87015d66207d0df3)
 - Ellen Chen -- [Assignment 1b](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/09/16/assignment-1b/)
+- Liam Tsang -- [Assignment 1b](https://www.notion.so/ltft/Week-2-066949d9926a46ac95ebde4aa13c001a)
 - Carolina Herrera -- [Week 2](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-two)
