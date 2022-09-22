@@ -21,3 +21,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Max Chu -- [1b](https://wp.nyu.edu/tischschoolofthearts-maxmachinelearning/)
 - Anzhelika Nastashchuk -- [Week 2](https://wp.nyu.edu/an/2022/09/16/week-2/)
 - Rebecca Jiang -- [Week 2](https://wp.nyu.edu/nyushanghai-mlblogs/2022/09/17/week-2/)
+- Jasper -- [Week 2 HW](https://zz4060.wixsite.com/jasper-s-homework)
