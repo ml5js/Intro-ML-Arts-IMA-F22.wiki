@@ -24,3 +24,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Andres -- [Week 1 hw](https://github.com/andresugartechea/Intro-ML-Arts/blob/main/homework/week_1/README.md)
 - Anzhelika -- [Week 1 HW](https://wp.nyu.edu/an/2022/09/10/week_1/)
 - Rebecca -- [Week 1 HW](https://wp.nyu.edu/nyushanghai-mlblogs/2022/09/08/a-peoples-guide-to-ai/)
+- Jasper -- [Week 1 HW](https://zz4060.wixsite.com/jasper-s-homework)
