@@ -16,3 +16,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Jiwon Yu - [Assignment 2](https://wp.nyu.edu/tischschoolofthearts-jiwon/week-3-homework/)
 - Demi Zhou - [Assignment 2](https://wp.nyu.edu/demizhoublog/week-3-homework/)
 - Liam Tsang [Assignment 2](https://ltft.notion.site/Week-3-d733e1f9a36b4a2b9ddc7c17722e3a22)
+- Ellen Chen [Assignment 2](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/09/23/assignment-2/)
