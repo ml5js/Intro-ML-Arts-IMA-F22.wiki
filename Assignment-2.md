@@ -13,3 +13,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Jasper Zhao -[Assignment 2](https://zz4060.wixsite.com/jasper-s-homework)
 - Hannah Zhao - [Assignment 2](https://positive-cup-9f3.notion.site/Assignment-2-e4f58efce1ec4eaa9478bbc12829943d)
 - Jiwon Yu - [Assignment 2](https://wp.nyu.edu/tischschoolofthearts-jiwon/week-3-homework/)
+- Demi Zhou - [Assignment 2](https://wp.nyu.edu/demizhoublog/week-3-homework/)
