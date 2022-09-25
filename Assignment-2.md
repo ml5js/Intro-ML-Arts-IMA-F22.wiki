@@ -20,3 +20,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Snow Chen [Assignment 2](https://wp.nyu.edu/nyushanghai-snowvr/2022/09/23/assignment-2/)
 - Carolina Herrera [Assignment 2](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-three)
 - max chu [Assignment 2](https://wp.nyu.edu/tischschoolofthearts-maxmachinelearning/02-transfer-learning/)
+- Anzhelika Nastashchuk [Assignment 2](https://wp.nyu.edu/an/2022/09/25/week-3/)
