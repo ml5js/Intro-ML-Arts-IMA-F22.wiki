@@ -18,3 +18,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Jasper Zhao - [Assignment 3](https://zz4060.wixsite.com/jasper-s-homework)
 - Anzhelika Nastashchuk - [Assignment 3](https://wp.nyu.edu/an/2022/09/30/week-4/) 
 - Ellen Chen - [Assignment 3](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/09/30/assignment-3/) 
+- Liam Tsang - [Assignment 3](https://ltft.notion.site/Week-4-94f7f93b06aa4b8ab049cfd76e504c51)
