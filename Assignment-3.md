@@ -15,3 +15,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Hannah Zhao - [Assign 3](https://www.notion.so/Assignment-73da0423debb489b82afb401ea36c722)
 - Jiwon Yu = [Assignment 3](https://wp.nyu.edu/tischschoolofthearts-jiwon/category/machine-learning-for-arts/)
 - Demi Zhou - [Assignment 3](https://wp.nyu.edu/demizhoublog/week-4-assignment/)
+- Jasper Zhao - [Assignment 3](- Demi Zhou - [Assignment 3](https://wp.nyu.edu/demizhoublog/week-4-assignment/))
