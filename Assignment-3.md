@@ -10,6 +10,7 @@ You are not required to make your posts publicly available, please see [these pr
 - Name - [title blog post](url), [title p5 sketch](url)
 - Ziyuan Lin - [Assignment 3](http://162.83.165.33:4242/week4)
 - Carolina Herrera - [Assignment 3](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-four)
+- Mingren Fu - [Assignment 3](https://mfnyuml.wordpress.com/2022/09/28/week-4/)
 - Jiayi Tan - [Assignment3](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-4/)
 - Hannah Zhao - [Assign 3](https://www.notion.so/Assignment-73da0423debb489b82afb401ea36c722)
 - Jiwon Yu = [Assignment 3](https://wp.nyu.edu/tischschoolofthearts-jiwon/category/machine-learning-for-arts/)
