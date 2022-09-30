@@ -17,3 +17,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Demi Zhou - [Assignment 3](https://wp.nyu.edu/demizhoublog/week-4-assignment/)
 - Jasper Zhao - [Assignment 3](https://zz4060.wixsite.com/jasper-s-homework)
 - Anzhelika Nastashchuk - [Assignment 3](https://wp.nyu.edu/an/2022/09/30/week-4/) 
+- Ellen Chen - [Assignment 3](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/09/30/assignment-3/) 
