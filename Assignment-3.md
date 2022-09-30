@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Carolina Herrera - [Assignment 3](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-four)
 - Jiayi Tan - [Assignment3](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-4/)
 - Hannah Zhao - [Assign 3](https://www.notion.so/Assignment-73da0423debb489b82afb401ea36c722)
+-Jiwon Yu = [Assignment 3](https://wp.nyu.edu/tischschoolofthearts-jiwon/category/machine-learning-for-arts/)
