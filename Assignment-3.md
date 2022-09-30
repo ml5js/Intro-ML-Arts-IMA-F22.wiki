@@ -10,3 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Name - [title blog post](url), [title p5 sketch](url)
 - Ziyuan Lin - [Assignment 3](http://162.83.165.33:4242/week4)
 - Carolina Herrera - [Assignment 3](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-four)
+- Jiayi Tan - [Assignment3] (https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-4/)
