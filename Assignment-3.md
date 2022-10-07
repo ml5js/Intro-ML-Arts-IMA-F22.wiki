@@ -14,6 +14,7 @@ You are not required to make your posts publicly available, please see [these pr
 - Jiayi Tan - [Assignment3](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-4/)
 - Hannah Zhao - [Assign 3](https://www.notion.so/Assignment-73da0423debb489b82afb401ea36c722)
 - Jiwon Yu = [Assignment 3](https://wp.nyu.edu/tischschoolofthearts-jiwon/category/machine-learning-for-arts/)
+- Rebecca Jiang - [Assignment 3](https://wp.nyu.edu/nyushanghai-mlblogs/2022/10/07/week-4/)
 - Demi Zhou - [Assignment 3](https://wp.nyu.edu/demizhoublog/week-4-assignment/)
 - Jasper Zhao - [Assignment 3](https://zz4060.wixsite.com/jasper-s-homework)
 - Anzhelika Nastashchuk - [Assignment 3](https://wp.nyu.edu/an/2022/09/30/week-4/) 
