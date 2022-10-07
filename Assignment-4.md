@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Hannah Zhao - [assignment 4](https://positive-cup-9f3.notion.site/Assignment-4-4ed9dacf5f0a46d395fe0c5651be3631)
 - Demi Zhou - [Assignment 4](https://wp.nyu.edu/demizhoublog/week-5-assignment/)
 - Mingren Fu - [Assignment 4](https://mfnyuml.wordpress.com/2022/10/06/week-5/)
+- Jiayi Tan - [Assignment 4] (https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-6/)
