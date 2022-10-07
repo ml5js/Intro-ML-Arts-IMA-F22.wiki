@@ -15,3 +15,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Jiayi Tan - [Assignment 4](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-6/)
 - Snow Chen - [Assignment4](https://wp.nyu.edu/nyushanghai-snowvr/2022/10/07/assignment-4/)
 - Anzhelika Nastashchuk - [Assignment 4](https://wp.nyu.edu/an/2022/10/07/week-5/)
+-Jiwon Yu - [Assignment 4](https://wp.nyu.edu/tischschoolofthearts-jiwon/1101-2/)
