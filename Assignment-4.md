@@ -13,3 +13,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Demi Zhou - [Assignment 4](https://wp.nyu.edu/demizhoublog/week-5-assignment/)
 - Mingren Fu - [Assignment 4](https://mfnyuml.wordpress.com/2022/10/06/week-5/)
 - Jiayi Tan - [Assignment 4](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-6/)
+- Snow Chen - [Assignment4](https://wp.nyu.edu/nyushanghai-snowvr/2022/10/07/assignment-4/)
