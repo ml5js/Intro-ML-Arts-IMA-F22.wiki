@@ -8,7 +8,7 @@
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
 
 - Name - [title blog post](url), [title p5 sketch](url)
-- Ziyuan Lin - [Assignment 2](http://162.83.165.33:4242/week3)
+- Ziyuan Lin - [Assignment 2](http://108.6.175.172:4242/week3)
 - Jiayi Tan -[Assignment 2](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-5/)
 - Mingren Fu - [Assignment 2](https://mfnyuml.wordpress.com/2022/09/22/week-3/)
 - Jasper Zhao -[Assignment 2](https://zz4060.wixsite.com/jasper-s-homework)
