@@ -18,3 +18,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Anzhelika Nastashchuk - [Assignment 4](https://wp.nyu.edu/an/2022/10/07/week-5/)
 - Jiwon Yu - [Assignment 4](https://wp.nyu.edu/tischschoolofthearts-jiwon/1101-2/)
 - Carolina Herrera - [Assignment 4](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-five)
+- Liam Tsang [Assignment 4](https://ltft.notion.site/Week-5-3a504f1fa41349578ee52993111d5579)
