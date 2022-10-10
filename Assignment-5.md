@@ -11,4 +11,4 @@ Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree
 Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree/main/05_cnn). Complete [assignment 5a](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/blob/main/05_cnn/README.md#assignment-5a) and post a link to a dataset below. -- **_Due Friday, Oct 14, 5 pm_**
 
 - Name - [link to dataset](URL)
-- Mingren Fu - [Assignment 5](https://mfnyuml.wordpress.com/2022/10/10/week-6/)
+- Mingren Fu - [Assignment 5 (Pet Dataset)](https://mfnyuml.wordpress.com/2022/10/10/week-6/)
