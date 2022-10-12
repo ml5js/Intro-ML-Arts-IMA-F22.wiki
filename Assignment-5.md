@@ -13,3 +13,4 @@ Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree
 - Name - [link to dataset](URL)
 - Mingren Fu - [Assignment 5](https://mfnyuml.wordpress.com/2022/10/10/week-6/)
 - Ziyuan Lin - [Assignment 5](http://108.6.175.172:4242/week6)
+- Carolina Herrera - [Assignment 5a](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-six)
