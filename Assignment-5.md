@@ -24,3 +24,4 @@ Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree
 - Snow Chen - [Assignment 5a](https://wp.nyu.edu/nyushanghai-snowvr/2022/10/14/assignment-5a/)
 - max chu - [Assignment 5a](https://www.kaggle.com/datasets/djathidiro/tongue-twister-dataset)
 - Anzhelika Nastashchuk - [Assignment 5a](https://wp.nyu.edu/an/2022/10/14/week-6/)
+- Jasper Zhao - [Assignment 5a](https://zz4060.wixsite.com/jasper-s-homework)
