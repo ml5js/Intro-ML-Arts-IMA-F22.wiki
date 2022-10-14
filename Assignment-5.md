@@ -22,4 +22,4 @@ Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree
 - Rebecca Jiang - [Assignment 5a](https://wp.nyu.edu/nyushanghai-mlblogs/2022/10/14/assignment-5a/)
 - Ellen Chen - [Assignment 5a](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/10/14/homework-5-2/)
 - Snow Chen - [Assignment 5a](https://wp.nyu.edu/nyushanghai-snowvr/2022/10/14/assignment-5a/)
-- max chu - [Assignment 5a] (https://www.kaggle.com/datasets/djathidiro/tongue-twister-dataset)
+- max chu - [Assignment 5a](https://www.kaggle.com/datasets/djathidiro/tongue-twister-dataset)
