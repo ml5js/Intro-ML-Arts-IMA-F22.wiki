@@ -17,4 +17,4 @@ Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree
 - Jiwon Yu [Assignment 5](https://wp.nyu.edu/tischschoolofthearts-jiwon/week-5-homework/)
 - Jiayi Tan - [Assignment5a](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-8/)
 - Hannah Zhao - [Assign 5a](https://www.notion.so/Assignment-5a-b9ff47994acb41f19827cb287918d74e)
--Demi Zhou - [Assignment 5](https://wp.nyu.edu/demizhoublog/week-6-assignment/)
+- Demi Zhou - [Assignment 5](https://wp.nyu.edu/demizhoublog/week-6-assignment/)
