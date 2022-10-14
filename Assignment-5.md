@@ -21,3 +21,4 @@ Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree
 - Liam Tsang - [Assignment 5](https://www.notion.so/ltft/Week-6-d441f90ccc494de8ad4fd7247d408c76)
 - Rebecca Jiang - [Assignment 5a](https://wp.nyu.edu/nyushanghai-mlblogs/2022/10/14/assignment-5a/)
 - Ellen Chen - [Assignment 5a](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/10/14/homework-5-2/)
+- Snow Chen - [Assignment 5a](https://wp.nyu.edu/nyushanghai-snowvr/2022/10/14/assignment-5a/)
