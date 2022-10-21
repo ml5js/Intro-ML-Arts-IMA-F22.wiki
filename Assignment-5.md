@@ -15,6 +15,7 @@ Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree
 - max chu - [Assignment 5B](https://wp.nyu.edu/tischschoolofthearts-maxmachinelearning/06-data/)
 - Anzhelika Nastashchuk - [Assignment 5B](https://wp.nyu.edu/an/2022/10/14/week-6/) 
 - Hannah Zhao - [Assignment 5B](https://positive-cup-9f3.notion.site/Assignment-5b-1f93c183b2274dfda846b12b95d415a4)
+- jiwon yu - [Assignment 5B](https://wp.nyu.edu/tischschoolofthearts-jiwon/wp-admin/post.php?post=1122&action=edit)
 
 ### Assignment A
 
