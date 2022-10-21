@@ -7,7 +7,7 @@ Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree
 - Name - [title blog post](url), [title p5 sketch](url)
 - Ziyuan Lin - [Assignment 5B](http://108.6.175.172:4242/week7)
 - Jiayi Tan - [Assignment 5B](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-8/)
-- Ellen Chen - [Assignment 5b] (https://wp.nyu.edu/tischschoolofthearts-myblog/wp-admin/post.php?post=303&action=edit)
+- Ellen Chen - [Assignment 5b](https://wp.nyu.edu/tischschoolofthearts-myblog/wp-admin/post.php?post=303&action=edit)
 
 ### Assignment A
 
