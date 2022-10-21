@@ -1,7 +1,7 @@
 ## Instructions
 
 1. Review [Session 7 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/tree/main/07_rnn).
-2. Complete the [assignment as described at the bottom of the Session 7 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/blob/main/07_rnn/README.md#assignment-7) and post a link to your work below. -- **_Due Monday, Oct 28, 5pm_**
+2. Complete the [assignment as described at the bottom of the Session 7 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F21/blob/main/07_rnn/README.md#assignment-7) and post a link to your work below. -- **_Due Friday, Oct 28, 5pm_**
 
 ### Post your work
 
