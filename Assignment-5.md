@@ -6,6 +6,7 @@ Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree
 
 - Name - [title blog post](url), [title p5 sketch](url)
 - Ziyuan Lin - [Assignment 5B](http://108.6.175.172:4242/week7)
+- Jiayi Tan - [Assignment 5B](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-8/)
 
 ### Assignment A
 
