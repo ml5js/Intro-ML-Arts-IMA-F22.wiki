@@ -10,7 +10,7 @@ Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree
 - Ellen Chen - [Assignment 5b](https://wp.nyu.edu/tischschoolofthearts-myblog/wp-admin/post.php?post=303&action=edit)
 - Snow Chen - [Assignment 5b](https://wp.nyu.edu/nyushanghai-snowvr/2022/10/07/assignment-4/)
 - Demi Zhou - [Assignment 5B](https://wp.nyu.edu/demizhoublog/assignment-5b/)
-- Mingren Fu - [Assignment 5b](https://mfnyuml.wordpress.com/2022/10/20/week-7/)
+- Mingren Fu - [Assignment 5B](https://mfnyuml.wordpress.com/2022/10/20/week-7/)
 - Jasper Zhao - [Assignment 5B](https://zz4060.wixsite.com/jasper-s-homework) 
 
 ### Assignment A
