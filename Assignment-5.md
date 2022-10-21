@@ -13,6 +13,7 @@ Review [Session 6 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree
 - Mingren Fu - [Assignment 5B](https://mfnyuml.wordpress.com/2022/10/20/week-7/)
 - Jasper Zhao - [Assignment 5B](https://zz4060.wixsite.com/jasper-s-homework) 
 - max chu - [Assignment 5B](https://wp.nyu.edu/tischschoolofthearts-maxmachinelearning/06-data/)
+- Anzhelika Nastashchuk - [Assignment 5B](https://wp.nyu.edu/an/2022/10/14/week-6/) 
 
 ### Assignment A
 
