@@ -13,3 +13,4 @@ You are not required to make your posts publicly available, please see [these pr
 - max chu - [Assignment 7](https://wp.nyu.edu/tischschoolofthearts-maxmachinelearning/7-face/)
 - Snow - [Assignment 7](https://editor.p5js.org/snow8485/sketches/zJJTV6kB3)
 - Jiwon - [Assignment 7](https://wp.nyu.edu/tischschoolofthearts-jiwon/assignment-7/)
+- Anzhelika Nastashchuk - [Assignment 7](https://wp.nyu.edu/an/2022/10/28/week-8/) 
