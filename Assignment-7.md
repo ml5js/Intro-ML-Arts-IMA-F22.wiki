@@ -9,3 +9,4 @@ You are not required to make your posts publicly available, please see [these pr
 
 - Name - [title blog post](url), [title p5 sketch](url)
 - Ziyuan - [Assignment 8](http://108.6.175.172:4242/week8)
+- Hannah - [Assign 7](https://positive-cup-9f3.notion.site/Assignment-7-3b7a751eb9604ec9b7a4e53c121e1662)
