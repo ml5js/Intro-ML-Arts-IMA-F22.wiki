@@ -12,6 +12,7 @@ You are not required to make your posts publicly available, please see [these pr
 - Hannah - [Assign 7](https://positive-cup-9f3.notion.site/Assignment-7-3b7a751eb9604ec9b7a4e53c121e1662)
 - max chu - [Assignment 7](https://wp.nyu.edu/tischschoolofthearts-maxmachinelearning/7-face/)
 - Snow - [Assignment 7](https://editor.p5js.org/snow8485/sketches/zJJTV6kB3)
+- Mingren - [Assignment 7] (https://mfnyuml.wordpress.com/2022/10/28/week-8/)
 - Jiwon - [Assignment 7](https://wp.nyu.edu/tischschoolofthearts-jiwon/assignment-7/)
 - Anzhelika Nastashchuk - [Assignment 7](https://wp.nyu.edu/an/2022/10/28/week-8/) 
 - Ellen - [Assignment 7](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/10/28/assignment-7/)
