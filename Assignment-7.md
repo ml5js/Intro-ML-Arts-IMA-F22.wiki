@@ -17,3 +17,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Anzhelika Nastashchuk - [Assignment 7](https://wp.nyu.edu/an/2022/10/28/week-8/) 
 - Ellen - [Assignment 7](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/10/28/assignment-7/)
 - Jasper - [Assignment 7](https://zz4060.wixsite.com/jasper-s-homework)
+- Jiayi Tan - [Assignment](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-11/)
