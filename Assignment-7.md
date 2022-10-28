@@ -18,3 +18,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Ellen - [Assignment 7](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/10/28/assignment-7/)
 - Jasper - [Assignment 7](https://zz4060.wixsite.com/jasper-s-homework)
 - Jiayi Tan - [Assignment 7](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-11/)
+- Liam Tsang - [Assignment 7](https://ltft.notion.site/Week-8-edd8b8eb9dd0409996e068e1d40908f7)
