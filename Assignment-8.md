@@ -10,4 +10,5 @@ You are not required to make your posts publicly available, please see [these pr
 - Name - [title blog post](url), [title p5 sketch](url)
 - Ziyuan - [Assignment 9](http://108.6.175.172:4242/week9)
 - Carolina - [Assignment 8](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-nine)
+- Mingren - [Assignment 8](https://mfnyuml.wordpress.com/2022/11/02/week-9/)
 - Hannah - [Assign 8](https://www.notion.so/Assignment-8-ce06b57699d641eaad776e41a95163e2)
