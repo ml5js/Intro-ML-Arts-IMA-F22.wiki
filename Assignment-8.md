@@ -15,3 +15,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Jiayi Tan - [Assignment 8](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-12/)
 - max chu - [Assignment 8](https://wp.nyu.edu/tischschoolofthearts-maxmachinelearning/8b-my-experience-with-dalle-2/)
 - jiwon yu - [Assignment 8](https://wp.nyu.edu/tischschoolofthearts-jiwon/)
+- Snow Chen - [Assignment 8](https://wp.nyu.edu/nyushanghai-snowvr/2022/11/04/assignment-8/)
