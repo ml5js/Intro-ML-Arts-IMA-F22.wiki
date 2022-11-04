@@ -17,3 +17,4 @@ You are not required to make your posts publicly available, please see [these pr
 - jiwon yu - [Assignment 8](https://wp.nyu.edu/tischschoolofthearts-jiwon/)
 - Snow Chen - [Assignment 8](https://wp.nyu.edu/nyushanghai-snowvr/2022/11/04/assignment-8/)
 - Anzhelika Nastashchuk - [Assignment 8](https://wp.nyu.edu/an/2022/11/04/week-9/) 
+- Ellen - [Assignment 8](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/11/04/assignment-8/) 
