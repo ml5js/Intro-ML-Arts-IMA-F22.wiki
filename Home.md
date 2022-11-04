@@ -7,10 +7,10 @@
 * [Assignment 5](Assignment-5)
 * [Assignment 7](Assignment-7)
 * [Assignment 8](Assignment-8)
-* [Assignment 9](Assignment-9)
 
 ## Final
 * [Final Proposals](Final-Proposals)
+* [Final Check-Ins](Final-Workshop-and-Testing)
 * [Final Check-Ins](Final-Workshop-and-Testing)
 * [Final Presentations](Final-Presentations)
 
