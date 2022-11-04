@@ -20,3 +20,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Ellen - [Assignment 8](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/11/04/assignment-8/) 
 - Liam Tsang [Assignment 8](https://ltft.notion.site/Week-9-46a2af0d402f4c79a3cb615cedcbd619)
 - Jasper Zhao- [Assignment 8](https://zz4060.wixsite.com/jasper-s-homework)
+- Rebecca - [Assignment 8](https://wp.nyu.edu/nyushanghai-mlblogs/2022/11/04/assignment-8/)
