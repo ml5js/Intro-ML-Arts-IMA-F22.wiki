@@ -9,4 +9,4 @@ You are not required to make your posts publicly available, please see [these pr
 
 - Name - [title blog post](url), [title p5 sketch](url)
 - Ziyuan - [Assignment 9](http://108.6.175.172:4242/week9)
-- Carolina - [Assignment 9](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-nine)
+- Carolina - [Assignment 8](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-nine)
