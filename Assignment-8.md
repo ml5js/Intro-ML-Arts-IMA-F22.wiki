@@ -14,3 +14,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Hannah - [Assign 8](https://www.notion.so/Assignment-8-ce06b57699d641eaad776e41a95163e2)
 - Jiayi Tan - [Assignment 8](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/auto-draft-12/)
 - max chu - [Assignment 8](https://wp.nyu.edu/tischschoolofthearts-maxmachinelearning/8b-my-experience-with-dalle-2/)
+- jiwon yu - [Assignment 8](https://wp.nyu.edu/tischschoolofthearts-jiwon/)
