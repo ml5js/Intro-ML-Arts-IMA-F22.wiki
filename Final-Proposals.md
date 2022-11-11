@@ -11,5 +11,5 @@
 - Jiayi Tan -- [Final proposal](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/final-proposal/), [Final proposal slides](https://www.canva.com/design/DAFRkD_qros/mSn4PqjE4qD3-ikiXRBSYQ/view?utm_content=DAFRkD_qros&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 - Max Chu -- [Final Project Proposal](https://wp.nyu.edu/tischschoolofthearts-maxmachinelearning/final-project-proposal/)
 - jiwon yu -- [final proposal](https://wp.nyu.edu/tischschoolofthearts-jiwon/1149-2/), [slides](https://docs.google.com/presentation/d/1KjiVN3AsW0mrRHwnd97Wqptm53hwd7FyO7mPHaXpiQc/edit?usp=sharing)
-- Ellen Chen -- [final Project Proposal](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/11/11/final-project-proposal/)
+- Ellen Chen -- [Final Project Proposal](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/11/11/final-project-proposal/)
 - Add your name here
