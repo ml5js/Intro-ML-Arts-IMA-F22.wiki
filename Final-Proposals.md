@@ -16,4 +16,5 @@
 - Ellen Chen -- [Final Proposal](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/11/11/final-project-proposal/), [Slide](https://docs.google.com/presentation/d/1qzQHubc6EL2CNd7V4aCRqEKG4-Do02G4tyrjm-814Os/edit?usp=sharing)
 - Anzhelika Nastashchuk -- [Final Proposal](https://wp.nyu.edu/an/2022/11/11/final-proposal/), [Slide](https://docs.google.com/presentation/d/1j5yvjun8CgZA3--yTkuAy9PaxpXVp_f-0atOSFsDRiA/edit?usp=sharing)
 - Jasper Zhao -- [Slide](https://docs.google.com/presentation/d/1raS5w9EKQCRrMS8hVqFNaBjLeWQilYBP/edit?usp=sharing&ouid=105047142165126288664&rtpof=true&sd=true)
+- Liam Tsang -- [Slide](https://docs.google.com/presentation/d/1j8zQ6IhtQvTIX7Hc-CHwYWW-YnTw6uGuWde9sVAg6ZA/edit?usp=sharing)
 - Add your name here
