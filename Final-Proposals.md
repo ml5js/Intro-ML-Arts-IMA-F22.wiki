@@ -14,5 +14,5 @@
 - Snow -- [Final Project Proposal](https://wp.nyu.edu/nyushanghai-snowvr/2022/11/11/final-proposal/), [slides](1hDe8uHG6wMBWqJOhq8tDlG9k0PkKCsURYypvF)
 - Hannah and Carolina -- [Slides](https://docs.google.com/presentation/d/1hBUGAFEt7yuJuJgHSab4KL72mASIJjmc7Ld0tpKNmGU/edit?usp=sharing), [Proposal blog post - Carolina](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-ten)
 - Ellen Chen -- [Final Proposal](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/11/11/final-project-proposal/), [Slide](https://docs.google.com/presentation/d/1qzQHubc6EL2CNd7V4aCRqEKG4-Do02G4tyrjm-814Os/edit?usp=sharing)
-- Anzhelika Nastashchuk -- [Final Proposal](https://wp.nyu.edu/an/2022/11/11/final-proposal/),[Slide](https://docs.google.com/presentation/d/1j5yvjun8CgZA3--yTkuAy9PaxpXVp_f-0atOSFsDRiA/edit?usp=sharing)
+- Anzhelika Nastashchuk -- [Final Proposal](https://wp.nyu.edu/an/2022/11/11/final-proposal/), [Slide](https://docs.google.com/presentation/d/1j5yvjun8CgZA3--yTkuAy9PaxpXVp_f-0atOSFsDRiA/edit?usp=sharing)
 - Add your name here
