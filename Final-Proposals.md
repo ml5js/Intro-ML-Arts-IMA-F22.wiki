@@ -13,4 +13,5 @@
 - jiwon yu -- [final proposal](https://wp.nyu.edu/tischschoolofthearts-jiwon/1149-2/), [slides](https://docs.google.com/presentation/d/1KjiVN3AsW0mrRHwnd97Wqptm53hwd7FyO7mPHaXpiQc/edit?usp=sharing)
 - Ellen Chen -- [Final Project Proposal](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/11/11/final-project-proposal/)
 - Hannah and Carolina -- [proposal](https://docs.google.com/presentation/d/1hBUGAFEt7yuJuJgHSab4KL72mASIJjmc7Ld0tpKNmGU/edit?usp=sharing)
+- Rebecca -- [Final Proposal](https://wp.nyu.edu/nyushanghai-mlblogs/2022/11/11/final-project-proposal/)
 - Add your name here
