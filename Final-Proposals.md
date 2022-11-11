@@ -12,4 +12,5 @@
 - Max Chu -- [Final Project Proposal](https://wp.nyu.edu/tischschoolofthearts-maxmachinelearning/final-project-proposal/)
 - jiwon yu -- [final proposal](https://wp.nyu.edu/tischschoolofthearts-jiwon/1149-2/), [slides](https://docs.google.com/presentation/d/1KjiVN3AsW0mrRHwnd97Wqptm53hwd7FyO7mPHaXpiQc/edit?usp=sharing)
 - Snow -- [Final Project Proposal](https://wp.nyu.edu/nyushanghai-snowvr/2022/11/11/final-proposal/), [slides](1hDe8uHG6wMBWqJOhq8tDlG9k0PkKCsURYypvF)
+- Hannah and Carolina -- [Slides](https://docs.google.com/presentation/d/1hBUGAFEt7yuJuJgHSab4KL72mASIJjmc7Ld0tpKNmGU/edit?usp=sharing), [Proposal blog post - Carolina](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-ten)
 - Add your name here
