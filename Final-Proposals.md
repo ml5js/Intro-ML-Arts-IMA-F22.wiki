@@ -8,4 +8,5 @@
 - Name -- [blog title](post url), [slides title](slides URL)
 - Ziyuan -- [Final Proposal](http://108.6.175.172:4242/week10), [Slide](https://docs.google.com/presentation/d/1RT_glX4abQmGF_PyiUX2Hp8CnVCC8bIjC-AFUhda3n0/edit?usp=sharing)
 - Mingren -- [Final Proposal](https://mfnyuml.wordpress.com/2022/11/10/week-10/), [Slide](https://docs.google.com/presentation/d/1EcRHd-9yQKeoAr9wPp8SAE33sMqCre2LrtkKme2sy3c/edit?usp=sharing)
+- Jiayi Tan -- [Final proposal](https://wp.nyu.edu/tischschoolofthearts-jiayitanblog/final-proposal/), [Final proposal slides](https://www.canva.com/design/DAFRkD_qros/mSn4PqjE4qD3-ikiXRBSYQ/view?utm_content=DAFRkD_qros&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 - Add your name here if you want to present early!
