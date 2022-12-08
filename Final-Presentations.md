@@ -5,4 +5,5 @@
 
 ## Friday, 12/9
 
-- Name -- [title](url)
+- Name -- [title](URL)
+- Ziyuan Lin -- [Presentation](https://docs.google.com/presentation/d/1bOpvFWnTM5MZch6gH9etB90dY5-ZRKzeKWhrzgmBrH8/edit?usp=sharing)
