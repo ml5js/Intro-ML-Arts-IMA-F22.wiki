@@ -8,3 +8,4 @@
 - Name -- [title](URL)
 - Ziyuan Lin -- [Presentation](https://docs.google.com/presentation/d/1bOpvFWnTM5MZch6gH9etB90dY5-ZRKzeKWhrzgmBrH8/edit?usp=sharing)
 - Anzhelika Nastashchuk -- [Presentation](https://docs.google.com/presentation/d/1L-6VMozZ6gGroThoo-vn3ehXMz5STaaERfCPG2YgEMo/edit#slide=id.p)
+- Mingren Fu -- [Presentation](https://docs.google.com/presentation/d/16i0EE30NIshJoURqBqrDqF3IZlzAhNB-WLbcMuBb6vo/edit?usp=sharing)
