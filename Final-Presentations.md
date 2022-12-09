@@ -13,7 +13,7 @@ Welcome 5:20
 - [5:53]Mingren Fu -- [Presentation](https://docs.google.com/presentation/d/16i0EE30NIshJoURqBqrDqF3IZlzAhNB-WLbcMuBb6vo/edit?usp=sharing)
 - [6:07]Jiwon Yu -- [Final](https://wp.nyu.edu/tischschoolofthearts-jiwon/final-for-machine-learning/)
 - [6:21]Rebecca Jiang -- [Final](https://docs.google.com/presentation/d/1QdROlTRiOjHFW2OZ12RVe8p67Mo_yktimVu_YNu23OY/edit#slide=id.p)
-- [6:35]Jiayi Tan --[Final](https://jiayi11111.github.io/content-strategy-final/Final%20Portfolio/performer.html)
+- [6:35]Jiayi Tan --[Final](https://www.figma.com/proto/54IbihZO0I9JiNt4lUvZuf/Untitled?node-id=1%3A2&scaling=min-zoom&page-id=0%3A1)
 
 Break 6:50 - 7:00
 
