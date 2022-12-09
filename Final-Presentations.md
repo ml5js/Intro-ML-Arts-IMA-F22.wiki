@@ -18,7 +18,7 @@ Break 6:50 - 7:00
 
 - [7:00]Ellen Chen
 - [7:14]Sinuo Chen
-- [7:28]Carolina Herrera & Hannah Zhao
+- [7:28]Carolina Herrera & Hannah Zhao -- [Slides](https://www.canva.com/design/DAFTvjd8gvw/V394wAyc8XqxOgZgyu71vw/view?utm_content=DAFTvjd8gvw&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 - [7:42]Liam Tsang
 - [7:56]Jasper Zhao
 - [8:10]Max Chu
