@@ -13,7 +13,7 @@
 - Rebecca Jiang -- [Final](https://docs.google.com/presentation/d/1QdROlTRiOjHFW2OZ12RVe8p67Mo_yktimVu_YNu23OY/edit#slide=id.p)
 - Jiayi Tan --[Final](https://jiayi11111.github.io/content-strategy-final/Final%20Portfolio/performer.html)
 
-- Break
+Break
 
 - Ellen Chen
 - Sinuo Chen
