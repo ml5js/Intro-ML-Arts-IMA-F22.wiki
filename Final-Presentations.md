@@ -4,6 +4,7 @@
 2. Link to your blog post below (**due Wednesday, December 15**)
 
 ## Friday, 12/9
+Welcome
 
 - Name -- [title](URL)
 - Ziyuan Lin -- [Presentation](https://docs.google.com/presentation/d/1bOpvFWnTM5MZch6gH9etB90dY5-ZRKzeKWhrzgmBrH8/edit?usp=sharing)
