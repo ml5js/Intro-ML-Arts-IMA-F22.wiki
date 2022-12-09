@@ -22,5 +22,5 @@ Break 6:50 - 7:00
 - [7:28]Liam Tsang
 - [7:42]Jasper Zhao --[Slides](https://docs.google.com/presentation/d/1f_uI08U78sEf8y9cV3rK6eIUE3YrpiX4/edit?usp=sharing&ouid=105047142165126288664&rtpof=true&sd=true)
 - [7:56]Max Chu -- [presentation](https://docs.google.com/presentation/d/17mCwz_Kv9RhH9AKP7rbEOnGGRPsRZj4bI7FDeaPSnpo/edit#slide=id.g1b090d8c410_0_45)
-- [8:10]Sinuo Chen
+- [8:10]Sinuo Chen[final](https://docs.google.com/presentation/d/19Cwky5NWYu3tOGafjPQnydopWy4FygTBnBh12OqwBzU/edit?usp=sharing)
 
