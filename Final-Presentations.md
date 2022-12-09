@@ -10,4 +10,4 @@
 - Anzhelika Nastashchuk -- [Presentation](https://docs.google.com/presentation/d/1L-6VMozZ6gGroThoo-vn3ehXMz5STaaERfCPG2YgEMo/edit#slide=id.p)
 - Mingren Fu -- [Presentation](https://docs.google.com/presentation/d/16i0EE30NIshJoURqBqrDqF3IZlzAhNB-WLbcMuBb6vo/edit?usp=sharing)
 - jiwon yu -- [Final](https://wp.nyu.edu/tischschoolofthearts-jiwon/final-for-machine-learning/)
-- Rebecca Jiang -- [Final](https://docs.google.com/presentation/d/1QdROlTRiOjHFW2OZ12RVe8p67Mo_yktimVu_YNu23OY/edit#slide=id.g1b0350a47c9_0_5)
+- Rebecca Jiang -- [Final](https://docs.google.com/presentation/d/1QdROlTRiOjHFW2OZ12RVe8p67Mo_yktimVu_YNu23OY/edit#slide=id.p)
