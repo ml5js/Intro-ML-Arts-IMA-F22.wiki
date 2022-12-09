@@ -15,7 +15,6 @@
 - Ellen Chen
 - Sinuo Chen
 - Carolina Herrera & Hannah Zhao
-- Jiayi Tan
 - Liam Tsang
 - Jasper Zhao
 - Max Chu
