@@ -17,7 +17,7 @@ Welcome 5:20
 
 Break 6:50 - 7:00
 
-- [7:00]Ellen Chen
+- [7:00]Ellen Chen -- [Presentation](https://docs.google.com/presentation/d/16DnDuqLRcSH7y9Vi_H7sZGiaNQzkv6SoDQzqy0x39M8/edit#slide=id.g1b05b16cba4_0_0)
 - [7:14]Carolina Herrera & Hannah Zhao -- [Slides](https://www.canva.com/design/DAFTvjd8gvw/V394wAyc8XqxOgZgyu71vw/view?utm_content=DAFTvjd8gvw&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 - [7:28]Liam Tsang
 - [7:42]Jasper Zhao --[Slides](https://docs.google.com/presentation/d/1f_uI08U78sEf8y9cV3rK6eIUE3YrpiX4/edit?usp=sharing&ouid=105047142165126288664&rtpof=true&sd=true)
