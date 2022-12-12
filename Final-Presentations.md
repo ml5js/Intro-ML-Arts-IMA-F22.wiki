@@ -8,7 +8,7 @@
 Welcome 5:20
 
 - Name -- [title](URL)
-- [5:25]Ziyuan Lin -- [Presentation](https://docs.google.com/presentation/d/1bOpvFWnTM5MZch6gH9etB90dY5-ZRKzeKWhrzgmBrH8/edit?usp=sharing)
+- [5:25]Ziyuan Lin -- [Presentation](https://docs.google.com/presentation/d/1bOpvFWnTM5MZch6gH9etB90dY5-ZRKzeKWhrzgmBrH8/edit?usp=sharing), [Documentation](http://108.6.175.172:4242/final)
 - [5:39]Anzhelika Nastashchuk -- [Presentation](https://docs.google.com/presentation/d/1L-6VMozZ6gGroThoo-vn3ehXMz5STaaERfCPG2YgEMo/edit#slide=id.p)
 - [5:53]Mingren Fu -- [Presentation](https://docs.google.com/presentation/d/16i0EE30NIshJoURqBqrDqF3IZlzAhNB-WLbcMuBb6vo/edit?usp=sharing)
 - [6:07]Jiwon Yu -- [Final](https://wp.nyu.edu/tischschoolofthearts-jiwon/final-for-machine-learning/)
