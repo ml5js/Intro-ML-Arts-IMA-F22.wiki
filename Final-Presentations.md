@@ -12,7 +12,7 @@ Welcome 5:20
 - [5:39]Anzhelika Nastashchuk -- [Presentation](https://docs.google.com/presentation/d/1L-6VMozZ6gGroThoo-vn3ehXMz5STaaERfCPG2YgEMo/edit#slide=id.p), [Documentation](https://wp.nyu.edu/an/2022/12/14/final-documentation/)
 - [5:53]Mingren Fu -- [Presentation](https://docs.google.com/presentation/d/16i0EE30NIshJoURqBqrDqF3IZlzAhNB-WLbcMuBb6vo/edit?usp=sharing)
 - [6:07]Jiwon Yu -- [Final](https://wp.nyu.edu/tischschoolofthearts-jiwon/final-for-machine-learning/)
-- [6:21]Rebecca Jiang -- [Final](https://docs.google.com/presentation/d/1QdROlTRiOjHFW2OZ12RVe8p67Mo_yktimVu_YNu23OY/edit#slide=id.p)
+- [6:21]Rebecca Jiang -- [Presentation](https://docs.google.com/presentation/d/1QdROlTRiOjHFW2OZ12RVe8p67Mo_yktimVu_YNu23OY/edit#slide=id.p), [Documentation](https://wp.nyu.edu/nyushanghai-mlblogs/2022/12/14/final-project-documentation/)
 - [6:35]Jiayi Tan --[Presentation](https://www.figma.com/proto/54IbihZO0I9JiNt4lUvZuf/Untitled?node-id=1%3A2&scaling=min-zoom&page-id=0%3A1), [Documentation](https://docs.google.com/document/d/1s7nuIrKvswPc_jcq4A-pshBuiwEmIGA3n03HiFqDX90/edit?usp=sharing)
 
 Break 6:50 - 7:00
