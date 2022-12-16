@@ -18,7 +18,7 @@ Welcome 5:20
 Break 6:50 - 7:00
 
 - [7:00]Ellen Chen -- [Presentation](https://docs.google.com/presentation/d/16DnDuqLRcSH7y9Vi_H7sZGiaNQzkv6SoDQzqy0x39M8/edit#slide=id.g1b05b16cba4_0_0), [Documentation](https://wp.nyu.edu/tischschoolofthearts-myblog/2022/12/15/final-project-documentation-a-storybook-of-the-three-body-problem/)
-- [7:14]Carolina Herrera & Hannah Zhao -- [Slides](https://www.canva.com/design/DAFTvjd8gvw/V394wAyc8XqxOgZgyu71vw/view?utm_content=DAFTvjd8gvw&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink), [Documentation](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-fourteen)
+- [7:14]Carolina Herrera & Hannah Zhao -- [Slides](https://www.canva.com/design/DAFTvjd8gvw/V394wAyc8XqxOgZgyu71vw/view?utm_content=DAFTvjd8gvw&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink), [Documentation](https://wp.nyu.edu/tischschoolofthearts-croissanf/ml/#week-fourteen) + [Hannah Documentation](https://www.notion.so/Final-443aa91a16a8488385e725182eb88c62)
 - [7:28]Liam Tsang [Slides](https://docs.google.com/presentation/d/1ic_LIdGTc5XFmKoYe7O47UcSl8j44eU3O3PBdQoIzyk/edit#slide=id.g1b07f7aec88_4_0)
 - [7:42]Jasper Zhao --[Slides](https://docs.google.com/presentation/d/1f_uI08U78sEf8y9cV3rK6eIUE3YrpiX4/edit?usp=sharing&ouid=105047142165126288664&rtpof=true&sd=true)
 - [7:56]Max Chu -- [presentation](https://docs.google.com/presentation/d/17mCwz_Kv9RhH9AKP7rbEOnGGRPsRZj4bI7FDeaPSnpo/edit#slide=id.g1b090d8c410_0_45)
